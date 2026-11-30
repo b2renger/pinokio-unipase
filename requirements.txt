@@ -1,0 +1,12 @@
+# Inference dependencies for UniPASE (app/requirements.txt pins versions that
+# need Python 3.11+ and CUDA 11.8 wheels; torch/torchaudio are installed by torch.js).
+# espnet is installed separately with --no-deps (only two tiny modules are used).
+einops
+huggingface_hub
+librosa
+numpy
+omegaconf
+scipy
+soundfile
+tqdm
+gradio

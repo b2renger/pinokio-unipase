@@ -1,0 +1,5 @@
+{
+  "title": "UniPASE",
+  "description": "Universal speech restoration: denoise, dereverb, declip, bandwidth extension and packet loss concealment in one model",
+  "icon": "icon.png"
+}
